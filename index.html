@@ -2,17 +2,17 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Учебный сайт о безопасности в интернете для МАОУ ЦО №47.">
   <title>Безопасность в интернете — МАОУ ЦО №47</title>
-  <link rel="stylesheet" href="assets/styles.css">
+  <meta name="theme-color" content="#1265d6"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/styles.css?v=2">
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
   <div class="mobile-edge mobile-edge-top" aria-hidden="true"></div>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="index.html">Безопасность в интернете</a>
+      <a class="brand" href="index.html"><svg viewBox="0 0 28 32" fill="none" aria-hidden="true"><path d="M14 2 25 6v9c0 7-6 12-11 15C9 27 3 22 3 15V6L14 2Z" stroke="currentColor" stroke-width="2"/><path d="m9 15 4 4 7-8" stroke="currentColor" stroke-width="2"/></svg><span>Интернет<br><b>без риска</b></span></a>
       <nav class="site-nav" aria-label="Основная навигация">
         <a class="active" href="index.html">Главная</a>
         <a href="threats.html">Угрозы</a>
@@ -22,11 +22,19 @@
   </header>
   <main id="main">
     <section class="hero container">
-      <p class="eyebrow">Учебный проект · 9 класс</p>
-      <h1>Безопасность в интернете для МАОУ ЦО №47</h1>
+      <div class="hero-copy"><p class="school-label">МАОУ ЦО №47 · Учебный проект</p>
+      <h1>Твоя жизнь.<br>Твои данные.<br><span>Твоя защита.</span></h1>
       <p class="lead">Практический гид: как распознавать обман, защищать аккаунты и спокойно действовать при угрозах.</p>
-      <div class="actions"><a class="button" href="quiz.html">Пройти тест</a><a class="text-link" href="threats.html">Изучить угрозы</a></div>
+      <div class="actions"><a class="button" href="quiz.html">Проверить себя</a><a class="text-link" href="threats.html">Изучить угрозы</a></div>
+      <div class="hero-facts"><span><b>8</b> ситуаций в тесте</span><span><b>40</b> вопросов в банке</span></div></div>
+      <div class="hero-visual"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <span class="visual-label">Цифровая безопасность</span>
+        <canvas id="object-view" tabindex="0" aria-label="Трёхмерный щит. Вращайте перетаскиванием или стрелками, клавиша Home возвращает исходный вид."></canvas>
+        <div class="security-note"><span class="note-check"><svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2"/></svg></span><div><strong>Защита начинается с тебя</strong><span>Пароли · Данные · Общение</span></div></div>
+        <span class="rotate-hint">Потяни, чтобы повернуть</span>
+      </div>
     </section>
+    <div class="topic-strip container"><span>Разберись в главном</span><a href="#accounts">Защита аккаунтов</a><a href="#help">Помощь при угрозе</a><a href="quiz.html">Практика</a></div>
 
     <section class="container section stats-section" aria-labelledby="home-stats-title">
       <div>
@@ -51,34 +59,22 @@
       </ol>
     </section>
 
-    <section class="container section theory">
+    <section class="container section theory account-section" id="accounts">
       <p class="eyebrow">Защита аккаунтов</p>
-      <h2>Пароли и двухфакторная аутентификация</h2>
+      <div class="learning-grid"><article class="learning-article"><h2>Пароли и двухфакторная аутентификация</h2>
       <p>Для каждого важного сервиса нужен отдельный длинный пароль. Если использовать один пароль везде, утечка на одном сайте откроет доступ к другим аккаунтам. Менеджер паролей помогает создавать и хранить уникальные комбинации.</p>
-      <p>Двухфакторная аутентификация добавляет второй этап проверки. Предпочтительны приложение-аутентификатор или ключ доступа. Код подтверждения нельзя сообщать никому: сотруднику поддержки он не нужен.</p>
-
-      <h2>Личные данные и цифровой след</h2>
+      <p>Двухфакторная аутентификация добавляет второй этап проверки. Предпочтительны приложение-аутентификатор или ключ доступа. Код подтверждения нельзя сообщать никому: сотруднику поддержки он не нужен.</p></article><article class="learning-article"><h2>Личные данные и цифровой след</h2>
       <p>Фотографии документов, адрес, геолокация, расписание и сведения о семье могут использоваться для обмана. Перед публикацией нужно проверить аудиторию и подумать, можно ли по записи определить место учёбы, проживания или ежедневный маршрут.</p>
-      <p>Удалённая публикация не всегда исчезает полностью: её могли сохранить или переслать. Поэтому безопаснее не размещать то, что может навредить вам или другому человеку.</p>
+      <p>Удалённая публикация не всегда исчезает полностью: её могли сохранить или переслать. Поэтому безопаснее не размещать то, что может навредить вам или другому человеку.</p></article><article class="learning-article"><h2>Безопасность устройства</h2>
+      <p>Обновления закрывают найденные уязвимости. Приложения следует устанавливать только из официальных магазинов и проверять запрашиваемые разрешения. Если фонарику нужен доступ к контактам или микрофону, это повод отказаться от установки.</p></article><article class="learning-article"><h2>Безопасное общение</h2>
+      <p>Даже сообщение от знакомого аккаунта может отправить злоумышленник. Необычную просьбу о деньгах, коде или файле нужно подтвердить по другому каналу. Голос и видео также могут быть подделаны.</p></article></div></section>
 
-      <h2>Безопасность устройства</h2>
-      <p>Обновления закрывают найденные уязвимости. Приложения следует устанавливать только из официальных магазинов и проверять запрашиваемые разрешения. Если фонарику нужен доступ к контактам или микрофону, это повод отказаться от установки.</p>
-
-      <h2>Безопасное общение</h2>
-      <p>Даже сообщение от знакомого аккаунта может отправить злоумышленник. Необычную просьбу о деньгах, коде или файле нужно подтвердить по другому каналу. Голос и видео также могут быть подделаны.</p>
-    </section>
-
-    <section class="container section theory">
+    <section class="container section theory emergency-section" id="help">
       <p class="eyebrow">Если что-то случилось</p>
-      <h2>Шантаж или угроза</h2>
-      <p>Не платите, не отправляйте новые материалы и не вступайте в перепалку. Сохраните скриншоты сообщений, профиль, ссылки, время и реквизиты. Расскажите родителю, учителю или школьному психологу, затем используйте жалобу и блокировку на платформе.</p>
-
-      <h2>Подозрение на взлом</h2>
-      <p>С безопасного обновлённого устройства откройте официальный сайт, смените пароль и завершите незнакомые сеансы. Проверьте резервную почту, номер телефона и способы восстановления. Предупредите контакты, что сообщения от вашего имени могли отправлять мошенники.</p>
-
-      <h2>Фишинговая ссылка или вредоносный файл</h2>
-      <p>Если вы только открыли ссылку, закройте страницу и ничего не вводите. Если ввели пароль, немедленно смените его на официальном сайте. При запуске подозрительного файла отключите устройство от сети и обратитесь за помощью к взрослому или специалисту.</p>
-    </section>
+      <div class="learning-grid"><article class="learning-article"><h2>Шантаж или угроза</h2>
+      <p>Не платите, не отправляйте новые материалы и не вступайте в перепалку. Сохраните скриншоты сообщений, профиль, ссылки, время и реквизиты. Расскажите родителю, учителю или школьному психологу, затем используйте жалобу и блокировку на платформе.</p></article><article class="learning-article"><h2>Подозрение на взлом</h2>
+      <p>С безопасного обновлённого устройства откройте официальный сайт, смените пароль и завершите незнакомые сеансы. Проверьте резервную почту, номер телефона и способы восстановления. Предупредите контакты, что сообщения от вашего имени могли отправлять мошенники.</p></article><article class="learning-article"><h2>Фишинговая ссылка или вредоносный файл</h2>
+      <p>Если вы только открыли ссылку, закройте страницу и ничего не вводите. Если ввели пароль, немедленно смените его на официальном сайте. При запуске подозрительного файла отключите устройство от сети и обратитесь за помощью к взрослому или специалисту.</p></article></div></section>
 
     <section class="container section text-section">
       <p class="eyebrow">Практика</p>
@@ -91,6 +87,6 @@
   <nav class="mobile-bottom-nav mobile-edge" aria-label="Мобильная навигация"><a class="active" href="index.html">Главная</a><a href="threats.html">Угрозы</a><a href="quiz.html">Тест</a></nav>
   <script src="assets/supabase-config.js"></script>
   <script src="assets/home-stats.js"></script>
-  <script src="assets/site.js"></script>
+  <script src="assets/site.js"></script><script src="assets/shield.js" defer></script>
 </body>
 </html>
